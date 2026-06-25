@@ -4,7 +4,7 @@ from mcp.server.fastmcp import FastMCP
 
 mcp = FastMCP("KiCad-Direct")
 
-PROJECT_DIR = "/Users/aryanruia/Documents/Rocketry/ARC27/Flight Computer/FlightComputer"
+PROJECT_DIR = "Enter folder location"
 
 def _find_pcb_file(explicit_name: str) -> str:
     """Helper to find the real pcb filename if the default isn't quite right."""
